@@ -69,8 +69,8 @@ src/
 │   ├── devices.repository.ts        # Accès MongoDB devices
 │   └── telemetry.repository.ts      # Accès MongoDB télémétrie
 └── schema/
-├── devices.schema.ts            # Schéma Zod devices
-└── telemetry.schema.ts          # Schéma Zod télémétrie
+    ├── devices.schema.ts            # Schéma Zod devices
+    └── telemetry.schema.ts          # Schéma Zod télémétrie
 
 ## Endpoints
 
